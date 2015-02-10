@@ -10,7 +10,7 @@
 
 - Andrews and Manrai 1999, "MDS Maps for Product Attributes and Market Response: An Application to Scanner Panel Data"
 
-- Elrod and Keane 1995, "A Factor Analytic Probit Model for Representing the Market Structure in Panel Data"
+- Elrod and Keane 1995, <a href="http://research.economics.unsw.edu.au/mkeane/F-A_Probit.pdf">"A Factor Analytic Probit Model for Representing the Market Structure in Panel Data"</a>
 
 > Impose a factor structure on the heterogeneity distribution
 
