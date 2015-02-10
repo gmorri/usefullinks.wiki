@@ -8,6 +8,8 @@
 
 - <a href="http://pgrouting.org/index.html"> pgRouting </a>
 
+- <a href="http://tilestache.org/doc/"> Tilestache </a>
+
 ## Imposm
 - <a href="http://imposm.org/docs/imposm/latest/"> Imposm 2.6.0 Documentation </a>
 
@@ -25,6 +27,12 @@
 
 > Discusses Gunicorn configuration with TileStache and Imposm.
 
+## Tutorials
+
 - <a href="http://mattmakesmaps.com/blog/2013/10/09/tilestache-rendering-topojson/"> "TileStache: Generate [Topo|Geo]JSON Vector Tiles"</a>, mattmakesmaps
 
-> Walks one through creating a PostGIS database, creating a TileStache config, and rendering data as TopoJSON, GeoJSON, or Mapnik Vector Tiles
+> How to create a PostGIS database, a TileStache config, and then render data as TopoJSON, GeoJSON, or Mapnik Vector Tiles
+
+- <a href = "http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/"> Absolute Beginner's Guide to Building a Map Server </a>, Axis Maps
+
+> How to establish a fully-functional web server containing PostGIS, Mapnik, and TileStache.
