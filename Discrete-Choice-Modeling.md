@@ -1,8 +1,24 @@
 # Discrete Choice Models
 
-## Examples
+## R
+
+- <A href="">"Fast Estimation of Multinomial Logit Models: R Package **mnlogit**" </a>
+
+> **mnlogit** offers speedups of 10x-50x for modestly sized problems and more than 100x for larger problems.  Running in parallel mode on a multicore machine gives an additional 2x-4x speedup on up to 8 processor cores.
+
+## Choice Sets
 
 - <a href="http://www.nuffield.ox.ac.uk/economics/papers/2012/Random%20Choice%20sets%20-%20Final%20-%20Oct%203,%202012.pdf"> "Estimation of Discrete Choice Models with Many Alternatives Using Random Subsets of the Full Choice Set: With and Application to Demand for Frozen Pizza"</a>, Keane (Oxford) & Wasi (Univ of Mich)
+
+- <a href="http://www.jstor.org/discover/10.2307/30036705?sid=21105323286801&uid=3739536&uid=2&uid=3739256&uid=4"> "A Choice Model with Conjunctive, Disjunctive, and Compensatory Screening Rules" </a>
+
+- <a href=""> "A Parsimonious Model of Stock-Keeping Unit Choice"</a>, by Teck H. Ho and Juin-Kuan Chong
+
+> The model posits that a product category consists of several salient attributes and that each attribute has different levels and represents a SKU as an attribute-level combination.  ... Since the number of parameters *does not* depend on either the number of SKUs in the category or number of levels in each salient attribute, it is particularly useful for demand forecasting and inventory planning in large product categories that have hundreds of SKUs.
+
+> - Below are several 
+
+## 
 
 - McFadden 1978, "Modeling the choice of residential location"
 
