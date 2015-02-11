@@ -14,9 +14,12 @@
 
 - <a href=""> "A Parsimonious Model of Stock-Keeping Unit Choice"</a>, by Teck H. Ho and Juin-Kuan Chong
 
-> The model posits that a product category consists of several salient attributes and that each attribute has different levels and represents a SKU as an attribute-level combination.  ... Since the number of parameters *does not* depend on either the number of SKUs in the category or number of levels in each salient attribute, it is particularly useful for demand forecasting and inventory planning in large product categories that have hundreds of SKUs.
+> The model posits that a product category consists of several salient attributes and that each attribute has different levels and represents a SKU as an attribute-level combination.  ... Since the number of parameters *does not* depend on either the number of SKUs in the category or number of levels in each salient attribute, it is particularly <u>useful for demand forecasting and inventory planning in large product categories that have hundreds of SKUs</u>.
 
-> - Below are several 
+> The model can be used for:
+- *Base volume forecasting*: The model reveals the relative contribution of each attribute level to the base volume while controlling for the marketing mix effects.
+- *Relative importance of each attribute*: One can easily analyze the relative importance of each salient attribute.
+- *Forecasting sales for line extensions*: The model can forecast sales for line extensions, whether of not these extensions introduce new attribute levels to a category.
 
 ## 
 
